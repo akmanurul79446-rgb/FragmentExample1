@@ -33,6 +33,7 @@ class BookDescription : Fragment()  {
         super.onSaveInstanceState(outState)
     }
 
+
     fun changeDescription(index: Int){
         bookIndex = index
         binding.tvDescription.text = arrBookDesc[bookIndex]

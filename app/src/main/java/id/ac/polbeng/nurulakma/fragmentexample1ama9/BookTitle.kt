@@ -40,6 +40,7 @@ class BookTitle : Fragment(), View.OnClickListener {
                 index = 2
             }
         }
+
         val activity = activity
         if (activity is Coordinator) {
             activity.onBookChanged(index)
